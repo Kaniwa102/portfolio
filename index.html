@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kaniwatech.com</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/2f01aeabf6.js" crossorigin="anonymous"></script>
+</head>
+<body>
+   <div id="header">
+    <div class="container">
+        <nav>
+            <img src="images/Screenshot (1).png copy.png" class="logo">
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Service</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fa-solid fa-x" onclick="closemenu()"></i>
+    
+            </ul>
+            <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+            <p>kaniwatech.com Website.</p>
+            <h1>Hi, I am <span>Caleb</span><br> Onduso </h1>
+        </div>
+    </div>
+   </div>
+
+  <!--------------------------About---------------------->
+   <div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="/images/93047e25-4f49-4beb-b4c6-914b84a3b5cb.jpg" >
+            </div>
+            <div class="about-col-2">
+                <h3 class="sub-title">Professional Summary</h3>
+                <p>
+                   Innovative and self-driven entrepreneur with a strong foundation in mechanical engineering and a passion for technology. Founder of KaniwaTech.com, a company specializing in Data Science, Data Analytics, and Machine Learning. Skilled in leveraging analytical and machine learning techniques to solve complex business challenges. Proficient in using cutting-edge tools and technologies to deliver tailored solutions for clients. Currently I work as a freelancer, continuously expanding expertise in the rapidly evolving tech landscape.
+                </p>
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                    <p class="tab-links" onclick="opentab('education')">Education</p>
+                </div>
+                <div class="tab-content active-tab" id="skills">
+                    <ul>
+                        <li><span>Data Science</span></li>
+                        <ul>
+                            <li>Python</li>
+                            <li>SQL</li>
+                            <li>predictive modeling</li>
+                            <li>ETL pipelines</li>
+                            <li>web scraping</li>
+                            
+                        </ul>
+                        <li><span>Data Analytics</span></li>
+                        <ul>
+                            <li>Excel</li>
+                            <li>Tableau</li>
+                            <li>Power Bi</li>
+                            <li>python</li>
+                            <li>data visualisation</li>
+                        </ul>
+
+                        <li><span>Machine learning Engineering</span></li>
+                        <ul>
+                            <li>TensorFlow</li>
+                            <li>Scikit-Learn</li>
+                            <li>Keras</li>
+                            
+                        </ul>
+                        <li><span>Cloud platforms</span></li>
+                        <ul>
+                            <li>Microsoft Azure</li>
+                            <li>Google cloud</li>
+                            <li>Amazon Web Service</li>
+                        </ul>
+                        
+                    </ul>
+                </div>
+                 <div class="tab-content" id="experience">
+                    <ul>
+                        <div class="exp">
+                            <h4>Founder and CEO</h4>
+                            <li><span>KaniwaTech.com, 2021 - Current</span></li> 
+                            <ul>
+                                <li>Established and manages a technology-focused startup delivering innovative solutions in Data Science, Data Analytics, and Machine Learning.</li>
+                                <li>Developed and implemented scalable solutions for diverse industries, enhancing decision-making and operational efficiency for clients.</li>
+                                <li>Spearhead projects in predictive analytics, data visualization, and AI-driven solutions, driving measurable business outcomes.</li>
+                                <li>Built and manages a team of skilled professionals to support the company’s mission.</li>
+                            </ul>
+                        
+                        </div>
+                        <div class="exp">
+                            <h4>Freelance Data Scientist & Machine Learning Specialist</h4>
+                            <li><span>2023- Current</span></li>  
+                            <ul>
+                                <li>Conducts end-to-end project management, including data collection, preprocessing, model development, and deployment</li>
+                                <li>Delivers customized data-driven solutions to clients in various industries, including finance, healthcare, and retail</li>
+                                <li>Provide consultancy on leveraging cloud-based solutions, particularly with Microsoft Azure, AWS and google cloud</li>
+                                <li>Creates interactive dashboards and data visualizations to communicate insights effectively</li>
+                                
+                                
+                            </ul>
+                        </div>
+                        
+                        
+                    </ul>
+                </div>
+                 <div class="tab-content" id="education">
+                    <ul>
+                        <div class="edu">
+                            <h4>Bachelor of Science in Mechanical Engineering</h4>
+                            <li>Technical University of Mombasa – 2018</li>
+                        </div>
+                        <div class="edu">
+                            <h4>High School Diploma</h4>
+                            <li>Kisumu Boys High School – 2013</li>
+                        </div>
+                        <h3>Certifications</h3>
+                        <div class="edu">
+                            <ul>
+                                <li>
+                                    Data Science Professional Certificate – IBM (via Coursera)</li>
+                                <li>Microsoft Azure Certification – Data Analytics and Machine Learning</li>
+                            </ul>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+   </div>
+
+   <!--------------------------Services-------------------->
+
+   <div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-brands fa-react"></i>
+                <h2>Data science</h2>
+                <ul>
+                    <li>Gathering, cleaning and processing raw data</li>
+                    <li>Designing predictive models and machine learning algorithms to mine big data sets</li>
+                    <li>Developing tools and processes to monitor and analyze data accuracy</li>
+                    <li>Deploy data tool such as PYTHON and SQL in data anaylsis</li>
+                    <li>Building data visualisation tools dashboards and reports</li>
+                    <li>Writing programs to automate data collection and processing</li>
+                </ul>
+             
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-database"></i>
+
+                <h2>Data analytics</h2>
+                <ul>
+                  <li>Collaborating with organisational leaders to identify information needs</li>  
+                  <li>Acquire data from primary and secondary sources</li>  
+                
+                  <li>Cleaning and reorganising data for analysis</li>  
+                  <li>Analyzing dataset to spot trends and patterns that can be translated into actionable insights</li>
+                  <li>Presenting finds in an easy to understand way to inform data driven decisions</li>
+                    
+                </ul>
+                <a href="#">Learn more</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-head-side-virus"></i>
+                           
+                <h2>Machine Learning</h2>
+                <ul> 
+                    <li>Natural Language processing</li>
+                    <li>Computer vision</li>
+                    <li>Speech recognition</li>
+                    <li>Email filtration </li>
+                    <li>Object detection</li>
+                    <li>Regression task prediction</li>
+                    <li>Object recognition</li>
+                </ul>
+                <a href="#">Learn more</a>
+            </div>
+        </div>
+    </div>
+   </div>
+
+   <!-----------------------portfolio---------------- -->
+   <div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="images/3d-render-flowing-network-connections-design-with-connecting-lines-dots.jpg">
+                <div class="layer">
+                    <h3>data science project</h3>
+                    <ul>
+                        <li>Titanic Survival prediction</li>
+                        <li>car price prediction in the kaggle dataset competion </li>
+                        <li>corona virus detection</li>
+                    </ul>
+                    <a href="https://github.com/Kaniwa102/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+               
+            </div>
+            <div class="work">
+                <img src="images/business-data-analysis.jpg">
+             <div class="layer">
+                    <h3>Data analysis projects</h3>
+                    <ul>
+                        <li>fifa dataset cleaning and visualisation</li>
+                        <li>Sales Forecasting tool</li>
+                        <li>Interactive business Dashboard</li>
+                    </ul>
+                    <a href="https://github.com/Kaniwa102/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+               
+            </div>
+            
+            <div class="work">
+                <img src="images/view-futuristic-robot-school-environment.jpg">
+                <div class="layer">
+                    <h3>Machine Learning projects</h3>
+                    <ul>
+                        <li>malaria detection using a dataset from Kaggle.com </li>
+                        <li>Speech recognition</li>
+                        <li>emotional detection using haggingFace pretrained model</li>
+                        <li>Customer churn prediction model</li>
+                    </ul>
+                    <a href="https://github.com/Kaniwa102/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+                
+            </div>
+            </div>
+        </div>
+        <a href="https://github.com/Kaniwa102/" class="btn">See more</a>
+    </div>
+   </div>
+
+<!-----------------------Contact---------------->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-regular fa-paper-plane"></i>ondusocaleb45@gmail.com</p>
+                <p><a href="+25414104121"></a><i class="fa-solid fa-phone"></i>+254714104121</p>
+                <div class="social-media-icon">
+                    <a href="https://facebook.com/Caleb Onduso/"><i class="fa-brands fa-square-facebook"></i></a>
+                   <a href="https://x.com/kaniwa102/"><i class="fa-brands fa-x-twitter"></i></a>
+                   <a href="https://instagram.com/calebonduso/"><i class="fa-brands fa-instagram"></i></a>
+                   <a href="https://linkedin.com/CALEB ONDUSO/"><i class="fa-brands fa-linkedin"></i></a>
+                </div> 
+                <a href="images/CURRICULUM VITAE.pdf" class="btn btn2">Download Cv</a>
+            </div>
+            <div class="contact-right">
+                <form  name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your name/company" required>
+                    <input type="email" name="Email" placeholder="your email" required>
+                    <textarea name="Message" rows="6" placeholder="your message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg">
+                    
+                </span>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Caleb Onduso<i class="fa-regular fa-copyright"></i> copyright. Developed by Onduso Caleb </p>
+    </div>
+</div>
+
+
+
+   <script>
+    var tablinks = document.getElementsByClassName('tab-links');
+    var tabcontents = document.getElementsByClassName('tab-content');
+
+    function opentab(tabname){
+        for (tablink of tablinks){
+            tablink.classList.remove('active-link');
+        }
+
+        for (tabcontent of tabcontents){
+            tabcontent.classList.remove('active-tab');
+        }
+        event.currentTarget.classList.add('active-link');
+        document.getElementById(tabname).classList.add('active-tab');
+    }
+
+
+    
+    
+   </script>
+   <script>
+    var sidemenu =document.getElementById('sidemenu')
+    function openmenu(){
+        sidemenu.style.right ="0";
+    }
+    function closemenu(){
+        sidemenu.style.right ="-200px";
+    }
+
+
+   </script>
+   <script>
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbwvBklyskEGXU5dBm0f_EKAwuDlQoA3wAnf3xO2dedt6FvT3XNC1kR5mYyYqPkdbJG-/exec'
+    const form = document.forms['submit-to-google-sheet']
+    const msg = document.getElementById("msg")
+  
+    form.addEventListener('submit', e => {
+      e.preventDefault()
+      fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+        .then(response => {
+            msg.innerHTML = "Message sent successfully"
+            setTimeout(() => {
+                msg.innerHTML=""
+                }, 2000);
+                form.reset();
+        } )
+        .catch(error => console.error('Error!', error.message))
+    })
+  </script>
+
+</body>
+</html>
